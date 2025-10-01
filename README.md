@@ -39,8 +39,6 @@ python main.py
 
 ## Directory Overview
 ```
-+-- Assignment 01.pdf (brief)
-+-- Assignment 01.txt (extracted brief)
 +-- README.md
 +-- requirements.txt
 +-- main.py
